@@ -1,0 +1,6 @@
+{
+  "name": "GlowStudio",
+  "description": "Clean dark-themed Material 3 BLE controller for MR Light LED strips with interactive color wheel, effects, animated shape mapping, saved presets, strand lines, and auto-reconnect.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

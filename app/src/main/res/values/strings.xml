@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">GlowStudio</string>
+    <string name="tab_control">Control</string>
+    <string name="tab_effects">Effects</string>
+    <string name="tab_canvas">Canvas</string>
+    <string name="tab_device">Device</string>
+    <string name="status_disconnected">Not connected</string>
+    <string name="status_scanning">Scanning…</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_service_missing">Light service not found</string>
+    <string name="status_bt_off">Turn Bluetooth on</string>
+    <string name="status_perm_needed">Bluetooth permission needed</string>
+    <string name="power_on">On</string>
+    <string name="power_off">Off</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_scan">Scan Nearby Lights</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_star">Star</string>
+    <string name="action_square">Square</string>
+    <string name="cd_power_toggle">Toggle light power</string>
+    <string name="cd_color_wheel">Interactive color wheel</string>
+    <string name="cd_shape_canvas">Interactive LED shape mapping canvas</string>
+    <string name="cd_delete_preset">Delete preset</string>
+    <string name="cd_verified_light">Verified MR Light device</string>
+    <string name="cd_connection_status">Connection status indicator</string>
+    <string name="cd_decrease">Decrease value</string>
+    <string name="cd_increase">Increase value</string>
+    <string name="cd_scan_devices">Scan for Bluetooth lights</string>
+</resources>
