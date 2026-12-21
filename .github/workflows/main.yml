@@ -1,4 +1,5 @@
-name:on: [workflow_dispatch]
+name:
+on: [workflow_dispatch]
 jobs:
   build:
     runs-on: ubuntu-latest
